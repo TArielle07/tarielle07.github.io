@@ -159,3 +159,86 @@ h1 {
   color: var(--bourgogne);
   text-decoration: underline;
 }
+
+
+
+
+/* PROJETS */
+.projets {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 88px 32px;
+}
+
+h2 {
+  margin: 0 0 48px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 60px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--bourgogne);
+}
+
+/* 2 colonnes sur ordinateur, 1 colonne sur téléphone */
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 64px 56px;
+}
+
+/* Cadres de couleur, en attendant les captures */
+.cadre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 16 / 10;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 40px;
+  color: var(--bourgogne);
+}
+
+.taupe {
+  background: #DCC9BE;
+}
+
+.rose {
+  background: #F3C3C6;
+}
+
+.bourgogne {
+  background: var(--bourgogne);
+  color: var(--beige);
+}
+
+h3 {
+  margin: 24px 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--bourgogne);
+}
+
+article p {
+  margin: 14px 0 0;
+}
+
+article .techno {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #7E4655;
+}
+
+.lien {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 0 4px;
+  font-weight: 600;
+  color: var(--bourgogne);
+  border-bottom: 2px solid var(--rose);
+}
+
+.lien:hover {
+  border-bottom-color: var(--bourgogne);
+}
