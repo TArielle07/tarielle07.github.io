@@ -242,3 +242,108 @@ article .techno {
 .lien:hover {
   border-bottom-color: var(--bourgogne);
 }
+
+
+/* Défilement doux quand on clique dans le menu */
+html {
+  scroll-behavior: smooth;
+}
+
+/* À PROPOS */
+.apropos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 72px;
+  max-width: 1056px;
+  margin: 0 32px;
+  padding: 72px 0 88px;
+  border-top: 1px solid var(--or);
+}
+
+/* Centre la section sur grand écran */
+@media (min-width: 1120px) {
+  .apropos {
+    margin: 0 auto;
+  }
+}
+
+.colonne {
+  flex: 1 1 300px; /* deux colonnes, ou une seule sur téléphone */
+}
+
+.apropos p {
+  margin: 0 0 16px;
+  font-size: 19px;
+}
+
+.apropos .signature {
+  margin-top: 28px;
+  font-family: "Pinyon Script", cursive;
+  font-size: 56px;
+  line-height: 1;
+  color: var(--bourgogne);
+}
+
+dl {
+  margin: 0;
+}
+
+dt {
+  font-weight: 600;
+  color: var(--bourgogne);
+}
+
+dd {
+  margin: 2px 0 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--or);
+}
+
+dd:last-child {
+  border-bottom: none;
+}
+
+/* CONTACT */
+.contact {
+  padding: 88px max(32px, calc((100% - 1056px) / 2)) 40px;
+  background: var(--bourgogne);
+  color: var(--beige);
+}
+
+.contact h2 {
+  margin: 0;
+  font-size: clamp(44px, 6vw, 76px);
+  font-style: normal;
+  font-weight: 500;
+  color: var(--beige);
+}
+
+.contact p {
+  max-width: 480px;
+  margin: 20px 0 32px;
+  font-size: 19px;
+}
+
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contour {
+  background: transparent;
+  color: var(--beige);
+  outline: 1px solid var(--or);
+}
+
+.contour:hover {
+  color: var(--bourgogne);
+}
+
+.contact .droits {
+  max-width: none;
+  margin: 72px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--or);
+  font-size: 14px;
+}
