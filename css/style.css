@@ -49,10 +49,9 @@ a {
   padding-bottom: 20px;
 }
 
-.logo {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 26px;
-  font-weight: 600;
+.logo img {
+  display: block;
+  height: 72px;
 }
 
 .liens {
