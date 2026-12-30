@@ -51,7 +51,7 @@ a {
 
 .logo img {
   display: block;
-  height: 72px;
+  height: 96px;
 }
 
 .liens {
@@ -123,21 +123,12 @@ h1 {
   margin: 0 auto;
 }
 
-/* Le cercle rose flou derrière le blason */
-.blason::before {
-  content: "";
-  position: absolute;
-  inset: 10% 0;
-  background: var(--rose);
-  border-radius: 50%;
-  opacity: 0.34;
-  filter: blur(48px);
-}
+
 
 .blason img {
-  position: relative; /* place l'image devant le cercle */
   display: block;
   width: 100%;
+  opacity: 0.3; /* 0 = invisible, 1 = plein */
 }
 
 /* BANDE D'INFOS */
