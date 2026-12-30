@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderBloom | Arielle Talabert</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=DM+Sans:wght@400;500;600&family=Pinyon+Script&display=swap">
+  <!-- ../ veut dire « remonte d'un dossier » -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="accueil">
+    <nav class="menu">
+      <a href="../index.html" class="logo">
+        <img src="../images/crest-gold.png" alt="Retour à l’accueil">
+      </a>
+      <div class="liens">
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="titre-projet">
+      <h1>WanderBloom</h1>
+      <p>Un jeu 2D doux et coloré, en quatre niveaux, créé en équipe avec Unity.</p>
+    </div>
+  </header>
+
+  <!-- FICHE DU PROJET -->
+  <div class="infos">
+    <span>Unity 6, C#</span>
+    <span>Équipe de quatre</span>
+    <span>Automne 2026</span>
+    <a href="https://github.com/hindmn/420-250-Wanderbloom/tree/Arielle">Voir mon code</a>
+  </div>
+
+  <main class="page-projet">
+
+    <!-- MON NIVEAU -->
+    <section>
+      <h2>Mon niveau : Le Village</h2>
+      <video src="../images/wanderbloom-niveau1.mp4" poster="../images/wanderbloom-niveau1.jpg" autoplay loop muted playsinline controls aria-label="Extrait de mon niveau, Le Village"></video>
+      <p>Il faut ramasser 10 pommes en 60 secondes. Mais une poule se promène dans le village et vole les pommes dès qu’elle touche le joueur.</p>
+      <p>Voici ce que j’ai développé :</p>
+      <ul>
+        <li><strong>Un bond d’esquive</strong> avec la touche Espace, pour échapper à la poule</li>
+        <li><strong>L’animation de marche</strong> de la poule, qui patrouille et poursuit le joueur</li>
+        <li><strong>Un nuage et un son</strong> quand la poule vole une pomme</li>
+        <li><strong>Un compteur et une minuterie</strong>, avec des écrans de départ, de pause et de fin</li>
+        <li><strong>Des tests automatisés</strong>, pour vérifier que tout fonctionne encore après un changement</li>
+      </ul>
+    </section>
+
+    <!-- ÉQUIPE -->
+    <section>
+      <h2>Le travail d’équipe</h2>
+      <p>Chacune a créé son niveau sur sa propre branche. Chaque fonctionnalité avait sa tâche dans notre tableau Kanban sur GitHub, puis passait par une révision avant la fusion.</p>
+      <p>J’ai aussi rédigé le rapport UML et préparé la présentation de l’équipe.</p>
+
+      <div class="niveaux">
+        <figure>
+          <img src="../images/wanderbloom-niveau2.jpg" alt="Une forêt violette avec des champignons et des grenouilles">
+          <figcaption>La forêt, par Gaelle</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/wanderbloom-niveau3.jpg" alt="Une forêt enneigée avec des sapins et des cadeaux">
+          <figcaption>La forêt enneigée, par Hind</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/wanderbloom-niveau4.jpg" alt="Une mine sombre avec des rails et une chauve-souris">
+          <figcaption>La mine abandonnée, par Sara</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DÉFI -->
+    <section>
+      <h2>Un défi</h2>
+      <p>Après un <em>pull</em>, deux images du décor avaient disparu : elles n’avaient jamais été ajoutées à Git. Nous les avons récupérées avec des commandes Git, puis ajoutées au dépôt avec leurs fichiers <em>.meta</em>.</p>
+      <p>Depuis, je sais qu’il vaut mieux fusionner souvent, et pas seulement à la fin.</p>
+    </section>
+
+    <a href="../index.html#projets" class="lien">Retour aux projets</a>
+  </main>
+
+</body>
+</html>
