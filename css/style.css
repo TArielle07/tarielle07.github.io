@@ -442,3 +442,15 @@ dd:last-child {
     gap: 20px;
   }
 }
+
+/* Crédit photo */
+article .credit,
+.page-projet .credit {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #7E4655;
+}
+
+.page-projet .credit {
+  margin: -16px 0 28px; /* rapproche le crédit de la vidéo */
+}

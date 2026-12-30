@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Meal Mapp | Arielle Talabert</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=DM+Sans:wght@400;500;600&family=Pinyon+Script&display=swap">
+  <!-- ../ veut dire « remonte d'un dossier » -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="accueil">
+    <nav class="menu">
+      <a href="../index.html" class="logo">
+        <img src="../images/crest-logo.png" alt="Retour à l’accueil">
+      </a>
+      <div class="liens">
+        <a href="../index.html#projets">Projets</a>
+        <a href="../index.html#apropos">À propos</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="titre-projet">
+      <h1>The Meal Mapp</h1>
+      <p>Un site bilingue pour planifier ses repas de la semaine sans dépasser son budget.</p>
+    </div>
+  </header>
+
+  <!-- FICHE DU PROJET -->
+  <div class="infos">
+    <span>Vue.js, Express, MySQL</span>
+    <span>Équipe de deux</span>
+    <span>Automne 2026</span>
+    <a href="https://github.com/TArielle07/The-meal-mapp">Voir le code</a>
+  </div>
+
+  <main class="page-projet">
+
+    <!-- LE PROBLÈME -->
+    <section>
+      <h2>Le problème</h2>
+      <p>Décider quoi manger, faire la liste d’épicerie et respecter son budget prend du temps. The Meal Mapp réunit les trois : on choisit ses plats, le nombre de personnes et son budget, et l’application crée la liste d’épicerie.</p>
+      <video src="../images/mealmapp-demo.mp4" poster="../images/mealmapp-accueil.jpg" muted playsinline controls preload="none" aria-label="Démonstration : planifier une semaine, dépasser le budget, puis finaliser la liste"></video>
+      <p class="credit">Photo de figue : @designed_by_darya, sur Pinterest</p>
+      <p>Dans cette démonstration, le budget est dépassé. Le site avertit l’utilisateur, qui doit retirer des ingrédients ou augmenter son budget avant de finaliser sa liste.</p>
+    </section>
+
+    <!-- MON RÔLE -->
+    <section>
+      <h2>Mon rôle</h2>
+      <p>J’ai travaillé avec Gaelle, qui s’est occupée des recettes et des comptes. Voici ma partie :</p>
+      <ul>
+        <li><strong>La planification</strong> des plats de la semaine</li>
+        <li><strong>Les listes d’épicerie</strong>, avec les quantités et les prix</li>
+        <li><strong>Le budget</strong> et l’avertissement quand il est dépassé</li>
+        <li><strong>Le suivi des dépenses</strong> par semaine et par mois</li>
+        <li><strong>Le logo</strong>, une carte et une fourchette</li>
+      </ul>
+
+      <div class="niveaux">
+        <figure>
+          <img src="../images/mealmapp-planifier.jpg" alt="Page pour choisir ses plats, son budget et le nombre de personnes">
+          <figcaption>Planifier sa semaine</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/mealmapp-listes.jpg" alt="Tableau des listes d’épicerie avec leur total et leur budget">
+          <figcaption>Retrouver ses listes</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/mealmapp-depenses.jpg" alt="Total et moyenne des dépenses, avec un graphique par mois">
+          <figcaption>Suivre ses dépenses</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DÉFI -->
+    <section>
+      <h2>Un défi</h2>
+      <p>Au début, je ne savais pas par où commencer. J’ai utilisé les cas d’utilisation et les diagrammes UML pour découper le projet. J’ai alors vu clairement quoi construire, et dans quel ordre.</p>
+    </section>
+
+    <!-- APPRENTISSAGES -->
+    <section>
+      <h2>Ce que j’ai appris</h2>
+      <p>J’ai appris à relier une interface Vue.js à une API Express. J’ai aussi créé un site bilingue avec Vue.js, ce que j’avais déjà fait sur mobile avec Kotlin.</p>
+    </section>
+
+    <a href="../index.html#projets" class="lien">Retour aux projets</a>
+  </main>
+
+</body>
+</html>
