@@ -415,3 +415,30 @@ dd:last-child {
   font-size: 15px;
   color: #7E4655;
 }
+
+
+/* Captures d'écran dans les cadres */
+.cadre img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover; /* remplit le cadre sans déformer l'image */
+  object-position: top;
+}
+
+/* Capture de téléphone : on la voit en entier */
+.cadre .telephone {
+  padding: 24px 0;
+  object-fit: contain;
+}
+
+/* Sur téléphone : logo plus petit et liens plus serrés */
+@media (max-width: 480px) {
+  .logo img {
+    height: 80px;
+  }
+
+  .liens {
+    gap: 20px;
+  }
+}
