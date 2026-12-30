@@ -346,3 +346,9 @@ dd:last-child {
   border-top: 1px solid var(--or);
   font-size: 14px;
 }
+
+/* Vidéo du jeu dans son cadre */
+.cadre video {
+  display: block;
+  width: 100%;
+}
